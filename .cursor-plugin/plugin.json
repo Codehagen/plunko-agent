@@ -1,0 +1,14 @@
+{
+  "name": "plunko",
+  "version": "1.0.0",
+  "description": "Search every Norwegian company, save lists as tables, follow company events and enrich rows with data from Plunko's sources, in your Plunko workspace.",
+  "author": {
+    "name": "Plunko"
+  },
+  "homepage": "https://plunko.no",
+  "repository": "https://github.com/Codehagen/plunko-agent",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["norway", "companies", "prospecting", "sales", "leads", "crm", "enrichment"],
+  "skills": ["./skills/plunko"]
+}

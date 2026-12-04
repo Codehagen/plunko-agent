@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "plunko": {
+      "url": "https://plunko.no/api/mcp"
+    }
+  }
+}
