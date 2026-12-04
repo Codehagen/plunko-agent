@@ -10,5 +10,21 @@
   "homepage": "https://plunko.no",
   "repository": "https://github.com/Codehagen/plunko-agent",
   "license": "MIT",
-  "keywords": ["norway", "companies", "prospecting", "sales", "leads", "mcp"]
+  "keywords": [
+    "norway",
+    "companies",
+    "prospecting",
+    "sales",
+    "leads",
+    "mcp"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "plunko": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
 }

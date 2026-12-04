@@ -45,6 +45,15 @@ Any other MCP client can use the server directly:
 
 There is no local code. Every tool call goes to Plunko's hosted server at `https://plunko.no/api/mcp`.
 
+## What the plugin does on your machine and network
+
+- No local code, no shell commands and no background processes. Every tool call goes over HTTPS to `https://plunko.no/api/mcp`.
+- Sign-in is OAuth in the browser. Your agent stores the access and refresh token the way it stores any MCP sign-in; the plugin never reads tokens or files itself.
+- Write tools create tables, add rows and save signals in your Plunko workspace. No tool deletes anything.
+- Enrichment uses credits from your Plunko workspace. `foresla_berikelse` shows the cost first, and `bekreft` only runs with the one-time code from that proposal.
+- In Hermes the server is marked `untrusted`, so Hermes asks before each tool call until you choose to allow it.
+- No telemetry beyond the requests the tools make.
+
 ## Sign-in
 
 OAuth 2.1 with PKCE. The first time the agent calls Plunko, a browser opens to sign in. On the consent page you choose what the agent may do: read (always on), write and enrich. Nothing is ever deleted. Remove the connection under Settings → Connected apps in Plunko.
