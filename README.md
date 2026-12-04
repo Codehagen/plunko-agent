@@ -12,15 +12,17 @@ Requires a Plunko account ([plunko.no](https://plunko.no)). Answers are in Norwe
 
 ## Install
 
-The plugin contains the MCP server and one skill:
-
-| Path | What |
+| Agent | How |
 | --- | --- |
-| `mcp.json` | The hosted MCP server, `https://plunko.no/api/mcp` (streamable HTTP) |
-| `skills/plunko/` | What Plunko does and three prompts to try |
-| `.cursor-plugin/plugin.json` | Manifest for the Cursor Marketplace and Grok Bot |
+| Claude Code | `/plugin install plunko --marketplace Codehagen/plunko-agent` |
+| Cursor | Install **Plunko** from the Cursor Marketplace |
+| Grok Bot | **Connect apps** → Plunko |
+| Grok Build | `grok plugin marketplace add Codehagen/plunko-agent`, then `grok plugin install plunko` |
+| Gemini CLI | `gemini extensions install https://github.com/Codehagen/plunko-agent` |
+| Hermes Agent | `hermes plugins install plunko`, then `hermes plugins enable plunko` |
+| Claude and ChatGPT | Add `https://plunko.no/api/mcp` as a custom connector |
 
-Any MCP client can use the server directly:
+Any other MCP client can use the server directly:
 
 ```json
 {
@@ -29,6 +31,19 @@ Any MCP client can use the server directly:
   }
 }
 ```
+
+## What is in this repository
+
+| Path | What |
+| --- | --- |
+| `mcp.json`, `plugin.json` | Agent Plugins v1 package (Hermes, Cursor) |
+| `.cursor-plugin/` | Cursor Marketplace and Grok Bot |
+| `.claude-plugin/` | Claude Code plugin and marketplace |
+| `.grok-plugin/` | Grok Build plugin and marketplace |
+| `gemini-extension.json` | Gemini CLI extension |
+| `skills/plunko/` | What Plunko does and three prompts to try |
+
+There is no local code. Every tool call goes to Plunko's hosted server at `https://plunko.no/api/mcp`.
 
 ## Sign-in
 

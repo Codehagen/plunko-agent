@@ -1,0 +1,30 @@
+{
+  "name": "plunko",
+  "version": "1.0.0",
+  "description": "Search every Norwegian company, save lists as tables, follow company events and enrich rows with company data, in your Plunko workspace.",
+  "author": {
+    "name": "Plunko",
+    "url": "https://plunko.no"
+  },
+  "homepage": "https://plunko.no",
+  "repository": "https://github.com/Codehagen/plunko-agent",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "norway",
+    "companies",
+    "prospecting",
+    "sales",
+    "leads",
+    "mcp"
+  ],
+  "skills": [
+    "./skills/plunko"
+  ],
+  "mcpServers": {
+    "plunko": {
+      "type": "http",
+      "url": "https://plunko.no/api/mcp"
+    }
+  }
+}

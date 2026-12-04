@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "plunko",
+  "version": "1.0.0",
+  "description": "Connects the agent to Plunko's hosted MCP server: search every Norwegian company, save lists as tables, follow company events and enrich rows with company data.",
+  "author": {
+    "name": "Plunko",
+    "url": "https://plunko.no"
+  },
+  "homepage": "https://plunko.no",
+  "repository": "https://github.com/Codehagen/plunko-agent",
+  "license": "MIT",
+  "keywords": ["norway", "companies", "prospecting", "sales", "leads", "mcp"]
+}

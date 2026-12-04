@@ -1,0 +1,12 @@
+{
+  "name": "plunko",
+  "version": "1.0.0",
+  "description": "Search every Norwegian company, save lists as tables, follow company events and enrich rows with company data, in your Plunko workspace.",
+  "contextFileName": "skills/plunko/SKILL.md",
+  "mcpServers": {
+    "plunko": {
+      "httpUrl": "https://plunko.no/api/mcp",
+      "description": "Plunko's hosted MCP server. Signs in with OAuth in the browser on first use."
+    }
+  }
+}
