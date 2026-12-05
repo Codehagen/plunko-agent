@@ -19,7 +19,7 @@ Requires a Plunko account ([plunko.no](https://plunko.no)). Answers are in Norwe
 | Grok Bot | **Connect apps** → Plunko |
 | Grok Build | `grok plugin marketplace add Codehagen/plunko-agent`, then `grok plugin install plunko` |
 | Gemini CLI | `gemini extensions install https://github.com/Codehagen/plunko-agent` |
-| Hermes Agent | `hermes plugins install plunko`, then `hermes plugins enable plunko` |
+| Hermes Agent | See [Hermes Agent](#hermes-agent) below |
 | Claude and ChatGPT | Add `https://plunko.no/api/mcp` as a custom connector |
 
 Any other MCP client can use the server directly:
@@ -31,6 +31,35 @@ Any other MCP client can use the server directly:
   }
 }
 ```
+
+## Hermes Agent
+
+Hermes does not start OAuth by itself for a remote server in a plugin package, so add the server to `config.yaml` and sign in once:
+
+1. Install and enable the plugin (skill and server settings):
+
+   ```bash
+   hermes plugins install plunko
+   hermes plugins enable plunko
+   ```
+
+2. Add the server to `~/.hermes/config.yaml`:
+
+   ```yaml
+   mcp_servers:
+     plunko:
+       url: https://plunko.no/api/mcp
+       auth: oauth
+       trust: untrusted
+   ```
+
+3. Sign in:
+
+   ```bash
+   hermes mcp login plunko
+   ```
+
+   A browser opens to Plunko's consent page. Without this step every tool call returns 401.
 
 ## What is in this repository
 
@@ -48,7 +77,7 @@ There is no local code. Every tool call goes to Plunko's hosted server at `https
 ## What the plugin does on your machine and network
 
 - No local code, no shell commands and no background processes. Every tool call goes over HTTPS to `https://plunko.no/api/mcp`.
-- Sign-in is OAuth in the browser. Your agent stores the access and refresh token the way it stores any MCP sign-in; the plugin never reads tokens or files itself.
+- Sign-in is OAuth in the browser (in Hermes, after `hermes mcp login plunko`). Your agent stores the access and refresh token the way it stores any MCP sign-in; the plugin never reads tokens or files itself.
 - Write tools create tables, add rows and save signals in your Plunko workspace. No tool deletes anything.
 - Enrichment uses credits from your Plunko workspace. `foresla_berikelse` shows the cost first, and `bekreft` only runs with the one-time code from that proposal.
 - In Hermes the server is marked `untrusted`, so Hermes asks before each tool call until you choose to allow it.
@@ -56,7 +85,7 @@ There is no local code. Every tool call goes to Plunko's hosted server at `https
 
 ## Sign-in
 
-OAuth 2.1 with PKCE. The first time the agent calls Plunko, a browser opens to sign in. On the consent page you choose what the agent may do: read (always on), write and enrich. Nothing is ever deleted. Remove the connection under Settings → Connected apps in Plunko.
+OAuth 2.1 with PKCE. Claude, ChatGPT, Cursor, Grok and Gemini CLI open a browser to sign in the first time the agent calls Plunko. Hermes needs the login step above (`hermes mcp login plunko`). On the consent page you choose what the agent may do: read (always on), write and enrich. Nothing is ever deleted. Remove the connection under Settings → Connected apps in Plunko.
 
 ## Links
 
