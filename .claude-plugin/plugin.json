@@ -1,6 +1,6 @@
 {
   "name": "plunko",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search every Norwegian company, save lists as tables, follow company events and enrich rows with company data, in your Plunko workspace.",
   "author": {
     "name": "Plunko",
@@ -9,6 +9,7 @@
   "homepage": "https://plunko.no",
   "repository": "https://github.com/Codehagen/plunko-agent",
   "license": "MIT",
+  "privacyPolicyUrl": "https://plunko.no/personvern",
   "keywords": [
     "norway",
     "companies",
