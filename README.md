@@ -1,6 +1,6 @@
 # Plunko for AI agents
 
-Plunko covers every company in Norway, with roles, annual accounts and events such as new CEOs, address changes and bankruptcies. This plugin connects your agent to Plunko's hosted MCP server, so it can:
+Plunko covers every company in Norway, with roles, annual accounts and events such as new CEOs, address changes and bankruptcies. The data comes from many sources: public registers, the companies' own websites and more. This plugin connects your agent to Plunko's hosted MCP server, so it can:
 
 - search Norwegian companies by industry, municipality, size and events
 - look up one company by organisation number

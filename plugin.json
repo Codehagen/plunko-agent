@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "plunko",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Connects the agent to Plunko's hosted MCP server: search every Norwegian company, save lists as tables, follow company events and enrich rows with company data.",
   "author": {
     "name": "Plunko",
