@@ -5,7 +5,7 @@ description: Find Norwegian companies, save them as tables in Plunko, follow com
 
 # Plunko
 
-Plunko gives you every company in Norway, collected from our data sources, and lets you keep lists of them as tables in your Plunko workspace. Answers are in Norwegian.
+Plunko gives you every company in Norway, with data from many sources (public registers, company websites and more), and lets you keep lists of them as tables in your Plunko workspace. Answers are in Norwegian.
 
 When you connect, you choose what the agent may do:
 
