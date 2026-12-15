@@ -1,5 +1,7 @@
 # Plunko for AI agents
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/codehagen-plunko-agent-8achau?v=a34df59ea1cf6d4dd919607e4a467e9d)](https://m8ven.ai/mcp/codehagen-plunko-agent-8achau?s=readme)
+
 Plunko covers every company in Norway, with roles, annual accounts and events such as new CEOs, address changes and bankruptcies. The data comes from many sources: public registers, the companies' own websites and more. This plugin connects your agent to Plunko's hosted MCP server, so it can:
 
 - search Norwegian companies by industry, municipality, size and events
