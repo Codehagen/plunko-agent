@@ -34,6 +34,14 @@ Any other MCP client can use the server directly:
 }
 ```
 
+## Command line
+
+```bash
+npx plunko
+```
+
+Opens a start screen where you can search Norwegian companies (Node 24 or newer). Agents and scripts can run the commands directly and get JSON. See `npx plunko help`.
+
 ## Hermes Agent
 
 Hermes does not start OAuth by itself for a remote server in a plugin package, so add the server to `config.yaml` and sign in once:
@@ -74,11 +82,12 @@ Hermes does not start OAuth by itself for a remote server in a plugin package, s
 | `gemini-extension.json` | Gemini CLI extension |
 | `skills/plunko/` | What Plunko does and three prompts to try |
 
-There is no local code. Every tool call goes to Plunko's hosted server at `https://plunko.no/api/mcp`.
+This repository has no code that runs on your machine. The plugin sends every tool call to Plunko's hosted server at `https://plunko.no/api/mcp`.
 
 ## What the plugin does on your machine and network
 
-- No local code, no shell commands and no background processes. Every tool call goes over HTTPS to `https://plunko.no/api/mcp`.
+- The plugin has no local code and no background processes. Its tool calls go over HTTPS to `https://plunko.no/api/mcp`.
+- If the MCP server is not connected and your agent can run shell commands, the skill tells it to use the [`plunko`](https://www.npmjs.com/package/plunko) command line tool through `npx`. That downloads the package from npm and calls `https://plunko.no`. Its sign-in is stored in `~/.config/plunko/config.json`, readable only by you.
 - Sign-in is OAuth in the browser (in Hermes, after `hermes mcp login plunko`). Your agent stores the access and refresh token the way it stores any MCP sign-in; the plugin never reads tokens or files itself.
 - Write tools create tables, add rows and save signals in your Plunko workspace. No tool deletes anything.
 - Enrichment uses credits from your Plunko workspace. `foresla_berikelse` shows the cost first, and `bekreft` only runs with the one-time code from that proposal.
