@@ -6,13 +6,13 @@
   },
   "metadata": {
     "description": "Plunko for AI agents: Norwegian company data over MCP",
-    "version": "1.0.0"
+    "version": "1.0.3"
   },
   "plugins": [
     {
       "name": "plunko",
       "description": "Norwegian company data for sales: search every company in Norway by industry, place and size, follow company events (new CEO, bankruptcy, hiring) and save lists as tables. Data from public registers, company websites and more. Remote MCP with OAuth.",
-      "source": "./",
+      "source": "./claude",
       "strict": false
     }
   ]

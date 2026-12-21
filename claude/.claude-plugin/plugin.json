@@ -1,6 +1,6 @@
 {
   "name": "plunko",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Norwegian company data for sales: search every company in Norway by industry, place and size, follow company events (new CEO, bankruptcy, hiring) and save lists as tables. Data from public registers, company websites and more. Remote MCP with OAuth.",
   "author": {
     "name": "Plunko",
@@ -26,5 +26,9 @@
       "type": "http",
       "url": "https://plunko.no/api/mcp"
     }
-  }
+  },
+  "icon": ".claude-plugin/icon.png",
+  "supportUrl": "mailto:hei@plunko.no",
+  "documentationUrl": "https://plunko.no/integrasjoner/claude",
+  "termsOfServiceUrl": "https://plunko.no/vilkar"
 }
